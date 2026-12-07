@@ -1,0 +1,4 @@
+/*Yeabsra Gebremeskel  */
+char *PhraseBank[] = {"An Arm and a Leg", "It's Not Brain Surgery","Cry Over Spilt Milk","Every Cloud Has a Silver Lining", 
+"There's No I in Team", "Under the Weather", "Mouth watering", "Right Out of the Gate",
+"Let's Wait Awhile", "If You Can't Stand the Heat, Get Out of the Kitchen", ""};
